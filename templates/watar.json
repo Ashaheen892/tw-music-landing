@@ -1,0 +1,4034 @@
+{
+  "id": "411523a1-e4d2-4ab1-bcbe-3c559941b7c2",
+  "components": [
+    {
+      "title": "رأس المعادل",
+      "icon": "sicon-store",
+      "name": "eq-bar",
+      "props": {
+        "min-height": "90px"
+      },
+      "fields": [
+        {
+          "id": "bars",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 5,
+          "item_label": "شريط",
+          "fields": [
+            {
+              "id": "bars.text",
+              "type": "string",
+              "format": "text",
+              "label": "نص الشريط",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 140,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "bars.media",
+              "type": "items",
+              "format": "dropdown-list",
+              "source": "Manual",
+              "label": "بجانب النص",
+              "icon": "sicon-list",
+              "required": false,
+              "description": "اختر أيقونة من مكتبة سلة أو صورة صغيرة لمنتج أو شعار.",
+              "options": [
+                {
+                  "label": "بدون",
+                  "value": "none",
+                  "key": "606cc35e-49ed-46a4-994a-004537a83527"
+                },
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                },
+                {
+                  "label": "صورة مصغرة",
+                  "value": "image",
+                  "key": "ddf63246-edf4-4a77-b008-23cd595679c9"
+                }
+              ],
+              "selected": [
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                }
+              ],
+              "value": [
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                }
+              ]
+            },
+            {
+              "id": "bars.icon",
+              "type": "string",
+              "format": "icon",
+              "label": "الأيقونة",
+              "icon": "sicon-star2",
+              "required": false,
+              "value": "sicon-megaphone"
+            },
+            {
+              "id": "bars.image",
+              "type": "string",
+              "format": "image",
+              "label": "الصورة المصغرة",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 136×104 بكسل. تظهر بحجم ٣٤×٢٦ بكسل.",
+              "value": ""
+            },
+            {
+              "id": "bars.motion",
+              "type": "items",
+              "format": "dropdown-list",
+              "source": "Manual",
+              "label": "حركة الشريط",
+              "icon": "sicon-list",
+              "required": false,
+              "description": "المتحرك يمرّ الجملة باستمرار في الاتجاه المختار ويتوقف عند مرور المؤشر. الثابت يُبقيها في الوسط.",
+              "options": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                },
+                {
+                  "label": "متحرك لليسار ←",
+                  "value": "left",
+                  "key": "725c1f2c-65d0-4922-9fb0-ca2f651003a9"
+                },
+                {
+                  "label": "ثابت",
+                  "value": "still",
+                  "key": "a2c11df6-8715-4ef1-bd17-6f5f8a0609ae"
+                }
+              ],
+              "selected": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                }
+              ],
+              "value": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                }
+              ]
+            },
+            {
+              "id": "bars.link",
+              "type": "string",
+              "format": "text",
+              "label": "رابط الشريط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "اختياري. يفتح عند الضغط على الشريط.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            },
+            {
+              "id": "bars.bg",
+              "type": "string",
+              "format": "color",
+              "inputType": "color",
+              "label": "خلفية هذا الشريط",
+              "icon": "sicon-format-fill",
+              "required": false,
+              "description": "اتركه فارغاً ليأخذ لون الشريط العام.",
+              "value": ""
+            },
+            {
+              "id": "bars.ink",
+              "type": "string",
+              "format": "color",
+              "inputType": "color",
+              "label": "كتابة هذا الشريط",
+              "icon": "sicon-format-fill",
+              "required": false,
+              "description": "اتركه فارغاً ليأخذ لون الكتابة العام.",
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "bars.text": {
+                "ar": "آلات مضبوطة وجاهزة للعزف",
+                "en": "Instruments set up and ready to play"
+              },
+              "bars.media": [
+                {
+                  "label": "صورة مصغرة",
+                  "value": "image",
+                  "key": "ddf63246-edf4-4a77-b008-23cd595679c9"
+                }
+              ],
+              "bars.icon": "sicon-megaphone",
+              "bars.image": "https://images.pexels.com/photos/11970797/pexels-photo-11970797.jpeg?auto=compress&cs=tinysrgb&w=200",
+              "bars.motion": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                }
+              ],
+              "bars.link": "",
+              "bars.bg": "",
+              "bars.ink": ""
+            },
+            {
+              "bars.text": {
+                "ar": "حصة تعليم مجانية مع كل آلة",
+                "en": "A free lesson with every instrument"
+              },
+              "bars.media": [
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                }
+              ],
+              "bars.icon": "sicon-music",
+              "bars.image": "",
+              "bars.motion": [
+                {
+                  "label": "ثابت",
+                  "value": "still",
+                  "key": "a2c11df6-8715-4ef1-bd17-6f5f8a0609ae"
+                }
+              ],
+              "bars.link": "",
+              "bars.bg": "",
+              "bars.ink": ""
+            },
+            {
+              "bars.text": {
+                "ar": "تقسيط حتى ١٢ شهراً",
+                "en": "Pay over up to 12 months"
+              },
+              "bars.media": [
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                }
+              ],
+              "bars.icon": "sicon-wallet",
+              "bars.image": "",
+              "bars.motion": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                }
+              ],
+              "bars.link": "",
+              "bars.bg": "",
+              "bars.ink": ""
+            }
+          ]
+        },
+        {
+          "id": "bars_layout",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "عرض الأشرطة",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "كل شريط في سطر يعرض الأشرطة فوق بعضها. شريط واحد يتبدل يعرض شريطاً كل ٤ ثوانٍ ويتوقف عند مرور المؤشر.",
+          "options": [
+            {
+              "label": "كل شريط في سطر",
+              "value": "stack",
+              "key": "ace19321-3146-4dbd-9efb-99d5ded557a7"
+            },
+            {
+              "label": "شريط واحد يتبدل",
+              "value": "rotate",
+              "key": "10e7ce55-5907-4616-ad26-91328bce94d3"
+            }
+          ],
+          "selected": [
+            {
+              "label": "شريط واحد يتبدل",
+              "value": "rotate",
+              "key": "10e7ce55-5907-4616-ad26-91328bce94d3"
+            }
+          ],
+          "value": [
+            {
+              "label": "شريط واحد يتبدل",
+              "value": "rotate",
+              "key": "10e7ce55-5907-4616-ad26-91328bce94d3"
+            }
+          ]
+        },
+        {
+          "id": "announce_bg",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية الشريط في الفاتح",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليأخذ لون المتجر الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "announce_ink",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "كتابة الشريط في الفاتح",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليأخذ لون الكتابة المقابل للون الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "announce_bg_dark",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية الشريط في الداكن",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليبقى لون المتجر الأساسي في الداكن.",
+          "value": ""
+        },
+        {
+          "id": "announce_ink_dark",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "كتابة الشريط في الداكن",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليبقى لون الكتابة المقابل في الداكن.",
+          "value": ""
+        },
+        {
+          "id": "hd-announce",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "logo",
+          "type": "string",
+          "format": "image",
+          "label": "شعار",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "اتركه فارغاً ليظهر اسم المتجر. المقاس المقترح 280×80 بكسل.",
+          "value": ""
+        },
+        {
+          "id": "logo_dark",
+          "type": "string",
+          "format": "image",
+          "label": "شعار للوضع الداكن",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "يظهر عندما تكون الصفحة داكنة. بدونه يُستخدم الشعار الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "brand",
+          "type": "string",
+          "format": "text",
+          "label": "اسم المتجر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "مقام",
+            "en": "Maqam"
+          }
+        },
+        {
+          "id": "mark",
+          "type": "string",
+          "format": "text",
+          "label": "سطر صغير تحت الاسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "آلات موسيقية",
+            "en": "musical instruments"
+          }
+        },
+        {
+          "id": "home_url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الشعار",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": "#"
+        },
+        {
+          "id": "hd-brand",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "links",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "رابط",
+          "fields": [
+            {
+              "id": "links.label",
+              "type": "string",
+              "format": "text",
+              "label": "النص",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": {
+                "ar": "آلتك",
+                "en": "Your match"
+              }
+            },
+            {
+              "id": "links.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": "#match"
+            }
+          ],
+          "value": [
+            {
+              "links.label": {
+                "ar": "آلتك",
+                "en": "Your match"
+              },
+              "links.url": "#match"
+            },
+            {
+              "links.label": {
+                "ar": "الدوزان",
+                "en": "Tuner"
+              },
+              "links.url": "#tuner"
+            },
+            {
+              "links.label": {
+                "ar": "الدروس",
+                "en": "Lessons"
+              },
+              "links.url": "#lessons"
+            },
+            {
+              "links.label": {
+                "ar": "المتجر",
+                "en": "Shop"
+              },
+              "links.url": "#shop"
+            }
+          ]
+        },
+        {
+          "id": "hd-links",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "use_kit_font",
+          "type": "boolean",
+          "format": "switch",
+          "label": "خط المجموعة",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط قاهري للعناوين والقاهرة للنص.",
+          "value": false,
+          "selected": false
+        },
+        {
+          "id": "sticky",
+          "type": "boolean",
+          "format": "switch",
+          "label": "تثبيت الرأس عند التمرير",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "يبقى الشعار ظاهراً أثناء نزول الزائر.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "show_mode_toggle",
+          "type": "boolean",
+          "format": "switch",
+          "label": "زر الفاتح والداكن",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "أيقونة في الرأس تتبدل بين القمر والشمس، وتبدّل الأقسام المضبوطة على حسب الصفحة، وتتذكر اختيار الزائر.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "default_mode",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الصفحة عند الفتح",
+          "icon": "sicon-list",
+          "required": false,
+          "description": null,
+          "options": [
+            {
+              "label": "فاتح",
+              "value": "light",
+              "key": "246977be-8ccd-469f-b5fa-476cb7261e09"
+            },
+            {
+              "label": "داكن",
+              "value": "dark",
+              "key": "4b533f60-8db9-439f-9d02-d4bad156f45e"
+            },
+            {
+              "label": "حسب جهاز الزائر",
+              "value": "system",
+              "key": "b49f74bd-4d90-4b08-9e6b-ca45c2582642"
+            }
+          ],
+          "selected": [
+            {
+              "label": "فاتح",
+              "value": "light",
+              "key": "246977be-8ccd-469f-b5fa-476cb7261e09"
+            }
+          ],
+          "value": [
+            {
+              "label": "فاتح",
+              "value": "light",
+              "key": "246977be-8ccd-469f-b5fa-476cb7261e09"
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "4a2fcd5a-d469-4c65-b845-b9d2acfe8cc7",
+      "image": ""
+    },
+    {
+      "title": "واجهة المسرح",
+      "icon": "sicon-image",
+      "name": "stage-hero",
+      "props": {
+        "min-height": "620px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "على الخشبة",
+            "en": "On stage"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "ابدأ معزوفتك",
+            "en": "Start your piece"
+          }
+        },
+        {
+          "id": "title_accent",
+          "type": "string",
+          "format": "text",
+          "label": "الكلمة الملونة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "الأولى",
+            "en": "today"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "أعواد وغيتارات وكمانات وبيانوهات، نضبطها ونجربها قبل أن تخرج من المحل.",
+            "en": "Ouds, guitars, violins and pianos, set up and tested before they leave the shop."
+          }
+        },
+        {
+          "id": "tags",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "وسم",
+          "fields": [
+            {
+              "id": "tags.label",
+              "type": "string",
+              "format": "text",
+              "label": "النص",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            }
+          ],
+          "value": [
+            {
+              "tags.label": {
+                "ar": "عود",
+                "en": "Oud"
+              }
+            },
+            {
+              "tags.label": {
+                "ar": "غيتار",
+                "en": "Guitar"
+              }
+            },
+            {
+              "tags.label": {
+                "ar": "كمان",
+                "en": "Violin"
+              }
+            },
+            {
+              "tags.label": {
+                "ar": "بيانو",
+                "en": "Piano"
+              }
+            }
+          ]
+        },
+        {
+          "id": "image",
+          "type": "string",
+          "format": "image",
+          "label": "الصورة",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "المقاس المقترح 800×800 بكسل. تُقص دائرية وتدور.",
+          "value": "https://images.pexels.com/photos/30041266/pexels-photo-30041266.jpeg?auto=compress&cs=tinysrgb&w=900"
+        },
+        {
+          "id": "price",
+          "type": "string",
+          "format": "text",
+          "label": "السعر (رقم)",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "890"
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "تسوّق الآلات",
+            "en": "Shop instruments"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": ""
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "9a5580a2-fbfa-46dd-9622-e90406f73e67",
+      "image": ""
+    },
+    {
+      "title": "جدار الآلات",
+      "icon": "sicon-box",
+      "name": "gear-wall",
+      "props": {
+        "min-height": "560px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "المتجر",
+            "en": "Shop"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "معلّقة على الجدار",
+            "en": "Hanging on the wall"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 16,
+          "item_label": "آلة",
+          "fields": [
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.kind",
+              "type": "string",
+              "format": "text",
+              "label": "النوع",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.price",
+              "type": "string",
+              "format": "text",
+              "label": "السعر",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": false,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": "0"
+            },
+            {
+              "id": "items.image",
+              "type": "string",
+              "format": "image",
+              "label": "الصورة",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 600×800 بكسل.",
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "items.name": {
+                "ar": "عود عراقي",
+                "en": "Iraqi oud"
+              },
+              "items.kind": {
+                "ar": "وتريات شرقية",
+                "en": "Eastern strings"
+              },
+              "items.price": "1900",
+              "items.image": "https://images.pexels.com/photos/19585038/pexels-photo-19585038.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.name": {
+                "ar": "غيتار كلاسيك",
+                "en": "Classical guitar"
+              },
+              "items.kind": {
+                "ar": "وتريات",
+                "en": "Strings"
+              },
+              "items.price": "590",
+              "items.image": "https://images.pexels.com/photos/16040395/pexels-photo-16040395.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.name": {
+                "ar": "كمان طالب",
+                "en": "Student violin"
+              },
+              "items.kind": {
+                "ar": "وتريات بالقوس",
+                "en": "Bowed strings"
+              },
+              "items.price": "750",
+              "items.image": "https://images.pexels.com/photos/40708330/pexels-photo-40708330.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.name": {
+                "ar": "سنث ٤٩ مفتاح",
+                "en": "49-key synth"
+              },
+              "items.kind": {
+                "ar": "مفاتيح",
+                "en": "Keys"
+              },
+              "items.price": "1450",
+              "items.image": "https://images.pexels.com/photos/20766616/pexels-photo-20766616.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.name": {
+                "ar": "طبل سنير",
+                "en": "Snare drum"
+              },
+              "items.kind": {
+                "ar": "إيقاع",
+                "en": "Percussion"
+              },
+              "items.price": "620",
+              "items.image": "https://images.pexels.com/photos/30423003/pexels-photo-30423003.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.name": {
+                "ar": "يوكوليلي",
+                "en": "Ukulele"
+              },
+              "items.kind": {
+                "ar": "وتريات",
+                "en": "Strings"
+              },
+              "items.price": "240",
+              "items.image": "https://images.pexels.com/photos/5855893/pexels-photo-5855893.jpeg?auto=compress&cs=tinysrgb&w=700"
+            }
+          ]
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "كل الآلات",
+            "en": "All instruments"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": ""
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "c2be9dac-0c4b-46af-a1b4-30261ac1d72b",
+      "image": ""
+    },
+    {
+      "title": "خطة الدروس",
+      "icon": "sicon-calendar",
+      "name": "lesson-plan",
+      "props": {
+        "min-height": "460px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "الدروس",
+            "en": "Lessons"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "من أول نغمة إلى أول أغنية",
+            "en": "From the first note to the first song"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 4,
+          "item_label": "باقة",
+          "fields": [
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.sessions",
+              "type": "string",
+              "format": "text",
+              "label": "عدد الحصص",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": false,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": "4"
+            },
+            {
+              "id": "items.price",
+              "type": "string",
+              "format": "text",
+              "label": "السعر",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": false,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": "0"
+            },
+            {
+              "id": "items.text",
+              "type": "string",
+              "format": "textarea",
+              "label": "الوصف",
+              "icon": "sicon-paragraph",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 800,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            }
+          ],
+          "value": [
+            {
+              "items.name": {
+                "ar": "تعارف",
+                "en": "Intro"
+              },
+              "items.sessions": "4",
+              "items.price": "320",
+              "items.text": {
+                "ar": "مسك الآلة والنغمات الأولى.",
+                "en": "Holding the instrument and first notes."
+              }
+            },
+            {
+              "items.name": {
+                "ar": "أول مقام",
+                "en": "First maqam"
+              },
+              "items.sessions": "8",
+              "items.price": "580",
+              "items.text": {
+                "ar": "مقام كامل ومقطوعة قصيرة.",
+                "en": "A full maqam and a short piece."
+              }
+            },
+            {
+              "items.name": {
+                "ar": "على المسرح",
+                "en": "On stage"
+              },
+              "items.sessions": "16",
+              "items.price": "1050",
+              "items.text": {
+                "ar": "ثلاث مقطوعات وحفلة طلاب.",
+                "en": "Three pieces and a student concert."
+              }
+            }
+          ]
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "احجز أول حصة",
+            "en": "Book the first lesson"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": ""
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "7cf6fa83-8cf7-42f3-a927-ba224e45d50e",
+      "image": ""
+    },
+    {
+      "title": "ملاحظات الألبوم",
+      "icon": "sicon-chat",
+      "name": "liner-notes",
+      "props": {
+        "min-height": "420px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "آراء",
+            "en": "Reviews"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "كتبوا على غلاف الألبوم",
+            "en": "Written on the sleeve"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 10,
+          "item_label": "رأي",
+          "fields": [
+            {
+              "id": "items.text",
+              "type": "string",
+              "format": "textarea",
+              "label": "الرأي",
+              "icon": "sicon-paragraph",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 800,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.plays",
+              "type": "string",
+              "format": "text",
+              "label": "يعزف على",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            }
+          ],
+          "value": [
+            {
+              "items.text": {
+                "ar": "وصل العود مدوزن والأوتار جديدة، عزفت عليه نفس الليلة.",
+                "en": "The oud arrived tuned with new strings; I played it that night."
+              },
+              "items.name": {
+                "ar": "يزن",
+                "en": "Yazan"
+              },
+              "items.plays": {
+                "ar": "عود",
+                "en": "Oud"
+              }
+            },
+            {
+              "items.text": {
+                "ar": "أخذت الكمان إيجار ثلاثة أشهر ثم اشتريته.",
+                "en": "I rented the violin for three months, then bought it."
+              },
+              "items.name": {
+                "ar": "جود",
+                "en": "Joud"
+              },
+              "items.plays": {
+                "ar": "كمان",
+                "en": "Violin"
+              }
+            },
+            {
+              "items.text": {
+                "ar": "حصة التعليم المجانية فرقت معي كثير.",
+                "en": "The free lesson made a real difference."
+              },
+              "items.name": {
+                "ar": "عمر",
+                "en": "Omar"
+              },
+              "items.plays": {
+                "ar": "غيتار",
+                "en": "Guitar"
+              }
+            },
+            {
+              "items.text": {
+                "ar": "صوت البيانو الرقمي قريب جداً من الحقيقي.",
+                "en": "The digital piano sounds very close to the real thing."
+              },
+              "items.name": {
+                "ar": "لين",
+                "en": "Leen"
+              },
+              "items.plays": {
+                "ar": "بيانو",
+                "en": "Piano"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "377ede56-987c-44f1-b85e-96a2e3e13e7c",
+      "image": ""
+    },
+    {
+      "title": "شاشة العزف (ريلز)",
+      "icon": "sicon-image",
+      "name": "music-reels",
+      "props": {
+        "min-height": "560px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "عزف حي",
+            "en": "Live playing"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اسمع الآلة قبل أن تطلبها",
+            "en": "Hear it before you order"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 12,
+          "item_label": "مقطع",
+          "fields": [
+            {
+              "id": "items.video",
+              "type": "string",
+              "format": "text",
+              "label": "رابط الفيديو",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط ملف MP4 أو يوتيوب أو فيميو. يعمل بلا صوت، والصورة تظهر قبل تحميله. الأفضل مقطع طولي ٩:١٦.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            },
+            {
+              "id": "items.poster",
+              "type": "string",
+              "format": "image",
+              "label": "صورة الغلاف",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 720×1280 بكسل (طولية).",
+              "value": ""
+            },
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "العنوان",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 50,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.detail",
+              "type": "string",
+              "format": "text",
+              "label": "سطر صغير",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 70,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.button",
+              "type": "string",
+              "format": "text",
+              "label": "نص الزر",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.url",
+              "type": "string",
+              "format": "text",
+              "label": "رابط الزر",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "items.video": "https://videos.pexels.com/video-files/3709162/3709162-sd_506_960_25fps.mp4",
+              "items.poster": "https://images.pexels.com/videos/3709162/pexels-photo-3709162.jpeg?auto=compress&cs=tinysrgb&w=600",
+              "items.name": {
+                "ar": "الغيتار",
+                "en": "Guitar"
+              },
+              "items.detail": {
+                "ar": "نقر وأوتار",
+                "en": "Picking"
+              },
+              "items.button": {
+                "ar": "آلتك",
+                "en": "Your match"
+              },
+              "items.url": "#match"
+            },
+            {
+              "items.video": "https://videos.pexels.com/video-files/4553974/4553974-sd_540_960_30fps.mp4",
+              "items.poster": "https://images.pexels.com/videos/4553974/pexels-photo-4553974.jpeg?auto=compress&cs=tinysrgb&w=600",
+              "items.name": {
+                "ar": "الأكوستيك",
+                "en": "Acoustic"
+              },
+              "items.detail": {
+                "ar": "لحن هادئ",
+                "en": "A soft tune"
+              },
+              "items.button": {
+                "ar": "المتجر",
+                "en": "Shop"
+              },
+              "items.url": "#shop"
+            },
+            {
+              "items.video": "https://videos.pexels.com/video-files/4553977/4553977-sd_540_960_30fps.mp4",
+              "items.poster": "https://images.pexels.com/videos/4553977/pexels-photo-4553977.jpeg?auto=compress&cs=tinysrgb&w=600",
+              "items.name": {
+                "ar": "التمرين",
+                "en": "Practice"
+              },
+              "items.detail": {
+                "ar": "أول درس",
+                "en": "First lesson"
+              },
+              "items.button": {
+                "ar": "الدروس",
+                "en": "Lessons"
+              },
+              "items.url": "#lessons"
+            },
+            {
+              "items.video": "https://videos.pexels.com/video-files/4708934/4708934-sd_506_960_25fps.mp4",
+              "items.poster": "https://images.pexels.com/videos/4708934/pexels-photo-4708934.jpeg?auto=compress&cs=tinysrgb&w=600",
+              "items.name": {
+                "ar": "الحفلة",
+                "en": "The gig"
+              },
+              "items.detail": {
+                "ar": "على المسرح",
+                "en": "On stage"
+              },
+              "items.button": {
+                "ar": "",
+                "en": ""
+              },
+              "items.url": ""
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "a8f9a70d-0585-40c8-9be9-65378f023b4b",
+      "image": ""
+    },
+    {
+      "title": "أسئلة الموسيقى",
+      "icon": "sicon-help",
+      "name": "music-faq",
+      "props": {
+        "min-height": "420px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "أسئلة",
+            "en": "Questions"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "قبل أول نغمة",
+            "en": "Before the first note"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 12,
+          "item_label": "سؤال",
+          "fields": [
+            {
+              "id": "items.q",
+              "type": "string",
+              "format": "text",
+              "label": "السؤال",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 160,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.a",
+              "type": "string",
+              "format": "textarea",
+              "label": "الجواب",
+              "icon": "sicon-paragraph",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 800,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            }
+          ],
+          "value": [
+            {
+              "items.q": {
+                "ar": "هل تصل الآلة مضبوطة؟",
+                "en": "Does it arrive set up?"
+              },
+              "items.a": {
+                "ar": "نعم، نضبط الأوتار والارتفاع ونجربها قبل الشحن.",
+                "en": "Yes, we set strings and action and test before shipping."
+              }
+            },
+            {
+              "items.q": {
+                "ar": "كيف تُشحن الآلة؟",
+                "en": "How is it shipped?"
+              },
+              "items.a": {
+                "ar": "في حقيبتها داخل صندوق مبطّن مع تأمين.",
+                "en": "In its case inside a padded, insured box."
+              }
+            },
+            {
+              "items.q": {
+                "ar": "هل يوجد ضمان؟",
+                "en": "Is there a warranty?"
+              },
+              "items.a": {
+                "ar": "سنة على عيوب الصناعة وصيانة أولى مجانية.",
+                "en": "One year on defects plus a free first service."
+              }
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "27b9ddb5-15a3-4509-b196-26e7d1c10125",
+      "image": ""
+    },
+    {
+      "title": "قائمة الأعلى (إحصائيات)",
+      "icon": "sicon-star",
+      "name": "music-charts",
+      "props": {
+        "min-height": "320px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "بالأرقام",
+            "en": "In numbers"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "في قائمة الأعلى",
+            "en": "Top of the charts"
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 6,
+          "item_label": "رقم",
+          "fields": [
+            {
+              "id": "items.value",
+              "type": "string",
+              "format": "text",
+              "label": "الرقم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "١٠٠٠",
+                "en": "1,000"
+              }
+            },
+            {
+              "id": "items.label",
+              "type": "string",
+              "format": "text",
+              "label": "الوصف",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 60,
+              "value": {
+                "ar": "عميل",
+                "en": "customers"
+              }
+            }
+          ],
+          "value": [
+            {
+              "items.value": {
+                "ar": "٣٤٠",
+                "en": "340"
+              },
+              "items.label": {
+                "ar": "آلة في المعرض",
+                "en": "instruments on display"
+              }
+            },
+            {
+              "items.value": {
+                "ar": "٢١٠٠",
+                "en": "2,100"
+              },
+              "items.label": {
+                "ar": "عازف بدأ معنا",
+                "en": "players started with us"
+              }
+            },
+            {
+              "items.value": {
+                "ar": "١٢",
+                "en": "12"
+              },
+              "items.label": {
+                "ar": "معلماً",
+                "en": "teachers"
+              }
+            },
+            {
+              "items.value": {
+                "ar": "٢٤",
+                "en": "24"
+              },
+              "items.label": {
+                "ar": "ساعة للضبط والشحن",
+                "en": "hours to set up and ship"
+              }
+            }
+          ]
+        },
+        {
+          "id": "count_up",
+          "type": "boolean",
+          "format": "switch",
+          "label": "عدّ الأرقام عند الظهور",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "تبدأ الأرقام من الصفر وتعدّ حتى قيمتها أول مرة يظهر القسم.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "79a1c6bb-e4a7-4f27-82f1-7f3e47ccded3",
+      "image": ""
+    },
+    {
+      "title": "ملصقات الأسطوانة (ماركات)",
+      "icon": "sicon-star2",
+      "name": "music-labels",
+      "props": {
+        "min-height": "320px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "الأقسام",
+            "en": "Departments"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "كل الأصوات",
+            "en": "Every sound"
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 12,
+          "item_label": "علامة",
+          "fields": [
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 60,
+              "value": {
+                "ar": "وتريات شرقية",
+                "en": "Eastern strings"
+              }
+            },
+            {
+              "id": "items.note",
+              "type": "string",
+              "format": "text",
+              "label": "سطر صغير",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 80,
+              "value": {
+                "ar": "عود وقانون",
+                "en": "Oud and qanun"
+              }
+            },
+            {
+              "id": "items.logo",
+              "type": "string",
+              "format": "image",
+              "label": "الشعار أو الصورة",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 240×240 بكسل، أو شعار PNG بخلفية شفافة.",
+              "value": ""
+            },
+            {
+              "id": "items.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط (اختياري)",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "items.name": {
+                "ar": "وتريات شرقية",
+                "en": "Eastern strings"
+              },
+              "items.note": {
+                "ar": "عود وقانون",
+                "en": "Oud and qanun"
+              },
+              "items.logo": "https://images.pexels.com/photos/14700053/pexels-photo-14700053.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "غيتارات",
+                "en": "Guitars"
+              },
+              "items.note": {
+                "ar": "أكوستيك وكهربائي",
+                "en": "Acoustic and electric"
+              },
+              "items.logo": "https://images.pexels.com/photos/9057791/pexels-photo-9057791.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "مفاتيح",
+                "en": "Keys"
+              },
+              "items.note": {
+                "ar": "بيانو وسنث",
+                "en": "Piano and synth"
+              },
+              "items.logo": "https://images.pexels.com/photos/36326033/pexels-photo-36326033.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "إيقاع",
+                "en": "Percussion"
+              },
+              "items.note": {
+                "ar": "درامز ودف",
+                "en": "Drums and daf"
+              },
+              "items.logo": "https://images.pexels.com/photos/9008801/pexels-photo-9008801.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "استوديو",
+                "en": "Studio"
+              },
+              "items.note": {
+                "ar": "سماعات ومكسر",
+                "en": "Headphones and mixers"
+              },
+              "items.logo": "https://images.pexels.com/photos/7243780/pexels-photo-7243780.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "0b1b79c2-b69b-45fd-bdcb-15f90ae3b0f9",
+      "image": ""
+    },
+    {
+      "title": "قائمة الأغاني (شركاء النجاح)",
+      "icon": "sicon-store",
+      "name": "music-setlist",
+      "props": {
+        "min-height": "320px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "شركاء النجاح",
+            "en": "Our partners"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "على قائمة الحفلة",
+            "en": "On tonight's setlist"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "معاهد ومسارح وصنّاع آلات نعزف معهم.",
+            "en": "Academies, stages and makers we play with."
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 12,
+          "item_label": "شريك",
+          "fields": [
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "اسم الشريك",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 60,
+              "value": {
+                "ar": "معهد النغم",
+                "en": "Nagham academy"
+              }
+            },
+            {
+              "id": "items.role",
+              "type": "string",
+              "format": "text",
+              "label": "دوره",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 80,
+              "value": {
+                "ar": "تعليم",
+                "en": "Teaching"
+              }
+            },
+            {
+              "id": "items.logo",
+              "type": "string",
+              "format": "image",
+              "label": "الشعار",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 320×160 بكسل، PNG بخلفية شفافة. بدونه يظهر الاسم.",
+              "value": ""
+            },
+            {
+              "id": "items.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط (اختياري)",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "items.name": {
+                "ar": "معهد النغم",
+                "en": "Nagham academy"
+              },
+              "items.role": {
+                "ar": "تعليم",
+                "en": "Teaching"
+              },
+              "items.logo": "",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "مسرح المدينة",
+                "en": "City stage"
+              },
+              "items.role": {
+                "ar": "حفلات",
+                "en": "Concerts"
+              },
+              "items.logo": "",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "ورشة العود",
+                "en": "Oud workshop"
+              },
+              "items.role": {
+                "ar": "صناعة",
+                "en": "Making"
+              },
+              "items.logo": "",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "شحن الآلات",
+                "en": "Instrument courier"
+              },
+              "items.role": {
+                "ar": "توصيل",
+                "en": "Delivery"
+              },
+              "items.logo": "",
+              "items.url": ""
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "f297cf23-00ee-46af-9ecd-cc5c6713bfe9",
+      "image": ""
+    },
+    {
+      "title": "كابينة الصوت (تواصل سريع)",
+      "icon": "sicon-chat",
+      "name": "music-booth",
+      "props": {
+        "min-height": "300px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "تواصل سريع",
+            "en": "Quick contact"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اعزف قبل أن تشتري",
+            "en": "Play before you buy"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "احجز موعداً في المعرض أو اسألنا عن أي آلة.",
+            "en": "Book a slot at the showroom or ask about any instrument."
+          }
+        },
+        {
+          "id": "phone",
+          "type": "string",
+          "format": "text",
+          "label": "رقم الاتصال",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "يظهر زر اتصال. اتركه فارغاً لإخفائه.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "01153958512"
+        },
+        {
+          "id": "phone_label",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان زر الاتصال",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اتصال",
+            "en": "Call"
+          }
+        },
+        {
+          "id": "phone_text",
+          "type": "string",
+          "format": "text",
+          "label": "نص زر الاتصال",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اتصل بالمعرض",
+            "en": "Call the showroom"
+          }
+        },
+        {
+          "id": "whatsapp",
+          "type": "string",
+          "format": "text",
+          "label": "رقم واتساب",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "بالصيغة الدولية بدون + أو مسافات.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "201153958512"
+        },
+        {
+          "id": "whatsapp_label",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان زر واتساب",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "واتساب",
+            "en": "WhatsApp"
+          }
+        },
+        {
+          "id": "whatsapp_text",
+          "type": "string",
+          "format": "text",
+          "label": "نص زر واتساب",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "احجز تجربة",
+            "en": "Book a try-out"
+          }
+        },
+        {
+          "id": "whatsapp_message",
+          "type": "string",
+          "format": "text",
+          "label": "رسالة واتساب الجاهزة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "مرحباً، أريد تجربة آلة",
+            "en": "Hello, I would like to try an instrument"
+          }
+        },
+        {
+          "id": "email",
+          "type": "string",
+          "format": "text",
+          "label": "البريد",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "يظهر زر بريد. اتركه فارغاً لإخفائه.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "hello@saji-tech.com"
+        },
+        {
+          "id": "email_label",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان زر البريد",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "البريد",
+            "en": "Email"
+          }
+        },
+        {
+          "id": "hours",
+          "type": "string",
+          "format": "text",
+          "label": "ساعات الرد",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "يومياً من ٤ عصراً حتى ١١ مساءً",
+            "en": "Daily 4 pm to 11 pm"
+          }
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "84f4b7ee-3003-489e-936f-50bb3e066a25",
+      "image": ""
+    },
+    {
+      "title": "تذكرة الحفلة (نافذة الخصم)",
+      "icon": "sicon-star",
+      "name": "music-offer",
+      "props": {
+        "min-height": "320px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "تذكرة دخول · الصف الأول",
+            "en": "Admit one · front row"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "خصم على أول آلة",
+            "en": "Off your first instrument"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "قدّم التذكرة عند الدفع، والحصة الأولى علينا.",
+            "en": "Show the ticket at checkout; the first lesson is on us."
+          }
+        },
+        {
+          "id": "percent",
+          "type": "string",
+          "format": "text",
+          "label": "الخصم بخط كبير",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 12,
+          "value": {
+            "ar": "١٢٪",
+            "en": "12%"
+          }
+        },
+        {
+          "id": "code",
+          "type": "string",
+          "format": "text",
+          "label": "كود الخصم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "يظهر مع زر نسخ. اتركه فارغاً لإخفائه.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "MAQAM12"
+        },
+        {
+          "id": "ends",
+          "type": "string",
+          "format": "text",
+          "label": "ينتهي في (اختياري)",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "بالصيغة 2026-12-31 23:59 . اتركه فارغاً لإخفاء العداد.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": ""
+        },
+        {
+          "id": "note",
+          "type": "string",
+          "format": "text",
+          "label": "سطر الشروط",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 120,
+          "value": {
+            "ar": "على الآلات فوق ٥٠٠ ر.س.",
+            "en": "On instruments over SAR 500."
+          }
+        },
+        {
+          "id": "image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة (اختيارية)",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "المقاس المقترح 800×800 بكسل.",
+          "value": "https://images.pexels.com/photos/10433478/pexels-photo-10433478.jpeg?auto=compress&cs=tinysrgb&w=700"
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اختر آلتك",
+            "en": "Pick your instrument"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": ""
+        },
+        {
+          "id": "of-popup",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "popup",
+          "type": "boolean",
+          "format": "switch",
+          "label": "إظهارها كنافذة منبثقة أيضاً",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "تظهر مرة واحدة لكل زيارة بعد عدد الثواني أدناه، ويستطيع الزائر إغلاقها. لا تظهر داخل محرر سلة.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "delay",
+          "type": "string",
+          "format": "text",
+          "label": "بعد كم ثانية تظهر النافذة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "8"
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "b5feaf81-6710-4e46-a488-51976639feca",
+      "image": ""
+    },
+    {
+      "title": "فوتر الأسطوانة",
+      "icon": "sicon-footer",
+      "name": "vinyl-footer",
+      "props": {
+        "min-height": "300px"
+      },
+      "fields": [
+        {
+          "id": "announce",
+          "type": "string",
+          "format": "text",
+          "label": "الشريط الإعلاني",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": "يظهر فوق الفوتر. اتركه فارغاً لإخفاء الشريط.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "حصة تعليم مجانية مع كل آلة — تقسيط حتى ١٢ شهراً",
+            "en": "Free lesson with every instrument — pay over 12 months"
+          }
+        },
+        {
+          "id": "announce_mode",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "حركة الشريط",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "المتحرك يمرّ الجملة باستمرار. الثابت يُبقيها في الوسط.",
+          "options": [
+            {
+              "label": "متحرك",
+              "value": "move",
+              "key": "54bbbd70-6886-42bb-a106-8b9d5d826d7f"
+            },
+            {
+              "label": "ثابت",
+              "value": "still",
+              "key": "b980bf52-8073-4397-a16d-5466836b03c3"
+            }
+          ],
+          "selected": [
+            {
+              "label": "متحرك",
+              "value": "move",
+              "key": "54bbbd70-6886-42bb-a106-8b9d5d826d7f"
+            }
+          ],
+          "value": [
+            {
+              "label": "متحرك",
+              "value": "move",
+              "key": "54bbbd70-6886-42bb-a106-8b9d5d826d7f"
+            }
+          ]
+        },
+        {
+          "id": "announce_bg",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية الشريط في الفاتح",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليأخذ لون المتجر الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "announce_ink",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "كتابة الشريط في الفاتح",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليأخذ لون الكتابة المقابل للون الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "announce_bg_dark",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية الشريط في الداكن",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليبقى لون المتجر الأساسي في الداكن.",
+          "value": ""
+        },
+        {
+          "id": "announce_ink_dark",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "كتابة الشريط في الداكن",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليبقى لون الكتابة المقابل في الداكن.",
+          "value": ""
+        },
+        {
+          "id": "ft-announce",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "logo",
+          "type": "string",
+          "format": "image",
+          "label": "شعار",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "اتركه فارغاً ليظهر اسم المتجر. المقاس المقترح 280×80 بكسل.",
+          "value": ""
+        },
+        {
+          "id": "logo_dark",
+          "type": "string",
+          "format": "image",
+          "label": "شعار للوضع الداكن",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "يظهر عندما تكون الصفحة داكنة. بدونه يُستخدم الشعار الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "brand",
+          "type": "string",
+          "format": "text",
+          "label": "اسم المتجر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "مقام",
+            "en": "Maqam"
+          }
+        },
+        {
+          "id": "mark",
+          "type": "string",
+          "format": "text",
+          "label": "سطر صغير تحت الاسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "٣٣ ⅓ لفة",
+            "en": "33 ⅓ RPM"
+          }
+        },
+        {
+          "id": "about",
+          "type": "string",
+          "format": "textarea",
+          "label": "نبذة",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "متجر سعودي للآلات الموسيقية والدروس، من العود إلى الدرامز.",
+            "en": "A Saudi store for instruments and lessons, from oud to drums."
+          }
+        },
+        {
+          "id": "payments",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 8,
+          "item_label": "وسيلة دفع",
+          "fields": [
+            {
+              "id": "payments.image",
+              "type": "string",
+              "format": "image",
+              "label": "أيقونة 64×64",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس: 64×64 بكسل، بصيغة PNG وخلفية شفافة.",
+              "value": ""
+            },
+            {
+              "id": "payments.label",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "مدى",
+                "en": "mada"
+              }
+            }
+          ],
+          "value": [
+            {
+              "payments.image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2220%22%20width%3D%2240%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22none%22%20stroke%3D%22%23140f0c%22%20stroke-width%3D%222.5%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2226%22%20width%3D%2240%22%20height%3D%226%22%20fill%3D%22%23140f0c%22%2F%3E%3C%2Fsvg%3E",
+              "payments.label": {
+                "ar": "مدى",
+                "en": "mada"
+              }
+            },
+            {
+              "payments.image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2218%22%20width%3D%2244%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22none%22%20stroke%3D%22%23140f0c%22%20stroke-width%3D%222.5%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%2224%22%20width%3D%2210%22%20height%3D%228%22%20rx%3D%221%22%20fill%3D%22%238c1c13%22%2F%3E%3C%2Fsvg%3E",
+              "payments.label": {
+                "ar": "بطاقة",
+                "en": "Card"
+              }
+            },
+            {
+              "payments.image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2220%22%20width%3D%2236%22%20height%3D%2226%22%20rx%3D%224%22%20fill%3D%22none%22%20stroke%3D%22%23140f0c%22%20stroke-width%3D%222.5%22%2F%3E%3Cpath%20d%3D%22M14%2028h36%22%20stroke%3D%22%23140f0c%22%20stroke-width%3D%222.5%22%2F%3E%3C%2Fsvg%3E",
+              "payments.label": {
+                "ar": "محفظة",
+                "en": "Wallet"
+              }
+            },
+            {
+              "payments.image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%2F%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2232%22%20r%3D%224%22%20fill%3D%22%23140f0c%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%224%22%20fill%3D%22%238c1c13%22%2F%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2232%22%20r%3D%224%22%20fill%3D%22%23140f0c%22%2F%3E%3C%2Fsvg%3E",
+              "payments.label": {
+                "ar": "تقسيط",
+                "en": "Split pay"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ft-cols",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "col1_title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان العمود الأول",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "الآلات",
+            "en": "Instruments"
+          }
+        },
+        {
+          "id": "col1",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "رابط",
+          "fields": [
+            {
+              "id": "col1.label",
+              "type": "string",
+              "format": "text",
+              "label": "النص",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": {
+                "ar": "المتجر",
+                "en": "Shop"
+              }
+            },
+            {
+              "id": "col1.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": "#shop"
+            }
+          ],
+          "value": [
+            {
+              "col1.label": {
+                "ar": "المتجر",
+                "en": "Shop"
+              },
+              "col1.url": "#shop"
+            },
+            {
+              "col1.label": {
+                "ar": "آلتك المناسبة",
+                "en": "Your match"
+              },
+              "col1.url": "#match"
+            },
+            {
+              "col1.label": {
+                "ar": "إيجار أم شراء",
+                "en": "Rent or buy"
+              },
+              "col1.url": "#rent"
+            }
+          ]
+        },
+        {
+          "id": "col2_title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان العمود الثاني",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "المساعدة",
+            "en": "Help"
+          }
+        },
+        {
+          "id": "col2",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "رابط",
+          "fields": [
+            {
+              "id": "col2.label",
+              "type": "string",
+              "format": "text",
+              "label": "النص",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": {
+                "ar": "الأسئلة",
+                "en": "Questions"
+              }
+            },
+            {
+              "id": "col2.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": "#faq"
+            }
+          ],
+          "value": [
+            {
+              "col2.label": {
+                "ar": "الدروس",
+                "en": "Lessons"
+              },
+              "col2.url": "#lessons"
+            },
+            {
+              "col2.label": {
+                "ar": "الأسئلة",
+                "en": "Questions"
+              },
+              "col2.url": "#faq"
+            },
+            {
+              "col2.label": {
+                "ar": "تواصل معنا",
+                "en": "Contact"
+              },
+              "col2.url": "#contact"
+            }
+          ]
+        },
+        {
+          "id": "col3_title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان العمود الثالث",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "تابعنا",
+            "en": "Follow us"
+          }
+        },
+        {
+          "id": "social",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "حساب",
+          "fields": [
+            {
+              "id": "social.network",
+              "type": "items",
+              "format": "dropdown-list",
+              "source": "Manual",
+              "label": "الأيقونة",
+              "icon": "sicon-list",
+              "required": false,
+              "description": "تظهر الأيقونة بجانب الرابط.",
+              "options": [
+                {
+                  "label": "إنستغرام",
+                  "value": "instagram",
+                  "key": "74be69b6-d80d-4b0c-9510-4e90436b0414"
+                },
+                {
+                  "label": "سناب شات",
+                  "value": "snapchat",
+                  "key": "0d3ce2ba-a137-4bb8-a837-e59271ae484c"
+                },
+                {
+                  "label": "تيك توك",
+                  "value": "tiktok",
+                  "key": "aad894d3-f76f-4d33-94c4-fce5163a840d"
+                },
+                {
+                  "label": "واتساب",
+                  "value": "whatsapp",
+                  "key": "90ef9e9b-a1f6-4f3e-aa75-e6d20e943b9c"
+                },
+                {
+                  "label": "إكس",
+                  "value": "x",
+                  "key": "f642bbd6-1157-4eff-8aa0-f0a5c5563b7d"
+                },
+                {
+                  "label": "يوتيوب",
+                  "value": "youtube",
+                  "key": "e8009608-b507-4e20-8e77-fb61bcd0c0d0"
+                }
+              ],
+              "selected": [
+                {
+                  "label": "إنستغرام",
+                  "value": "instagram",
+                  "key": "74be69b6-d80d-4b0c-9510-4e90436b0414"
+                }
+              ],
+              "value": [
+                {
+                  "label": "إنستغرام",
+                  "value": "instagram",
+                  "key": "74be69b6-d80d-4b0c-9510-4e90436b0414"
+                }
+              ]
+            },
+            {
+              "id": "social.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": "https://instagram.com/"
+            }
+          ],
+          "value": [
+            {
+              "social.network": [
+                {
+                  "label": "إنستغرام",
+                  "value": "instagram",
+                  "key": "74be69b6-d80d-4b0c-9510-4e90436b0414"
+                }
+              ],
+              "social.url": "https://instagram.com/"
+            },
+            {
+              "social.network": [
+                {
+                  "label": "سناب شات",
+                  "value": "snapchat",
+                  "key": "0d3ce2ba-a137-4bb8-a837-e59271ae484c"
+                }
+              ],
+              "social.url": "https://snapchat.com/"
+            },
+            {
+              "social.network": [
+                {
+                  "label": "تيك توك",
+                  "value": "tiktok",
+                  "key": "aad894d3-f76f-4d33-94c4-fce5163a840d"
+                }
+              ],
+              "social.url": "https://tiktok.com/"
+            },
+            {
+              "social.network": [
+                {
+                  "label": "إكس",
+                  "value": "x",
+                  "key": "f642bbd6-1157-4eff-8aa0-f0a5c5563b7d"
+                }
+              ],
+              "social.url": "https://x.com/"
+            }
+          ]
+        },
+        {
+          "id": "copyright",
+          "type": "string",
+          "format": "text",
+          "label": "سطر الحقوق",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "© ٢٠٢٦ مقام. جميع الحقوق محفوظة.",
+            "en": "© 2026 Maqam. All rights reserved."
+          }
+        },
+        {
+          "id": "legal",
+          "type": "string",
+          "format": "text",
+          "label": "السجل والرقم الضريبي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "س.ت ١٠١٠٠٠٠٠٠٠ — الرقم الضريبي ٣٠٠٠٠٠٠٠٠٠٠٠٠٠٣",
+            "en": "CR 1010000000 — VAT 300000000000003"
+          }
+        },
+        {
+          "id": "dock-line",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "show_whatsapp",
+          "type": "boolean",
+          "format": "switch",
+          "label": "زر واتساب ثابت",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "يبقى ظاهراً أثناء تمرير الصفحة.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "whatsapp_number",
+          "type": "string",
+          "format": "text",
+          "label": "رقم واتساب",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "بالصيغة الدولية بدون + أو مسافات.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "201153958512"
+        },
+        {
+          "id": "whatsapp_message",
+          "type": "string",
+          "format": "text",
+          "label": "رسالة واتساب الجاهزة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "مرحباً، عندي سؤال عن آلة",
+            "en": "Hello, I have a question about an instrument"
+          }
+        },
+        {
+          "id": "whatsapp_bg",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية زر واتساب",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": "#8c1c13"
+        },
+        {
+          "id": "whatsapp_ink",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون أيقونة واتساب",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": "#ffffff"
+        },
+        {
+          "id": "whatsapp_side",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "جهة زر واتساب",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "إذا اخترت الجهة نفسها لزر الرجوع، يُرفع واتساب فوقه حتى لا يتداخلا.",
+          "options": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "6a58b149-7ded-44c8-ad82-9cdd60d4b22b"
+            },
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "d8e57fbb-f16d-4163-9c6b-646751e235d3"
+            }
+          ],
+          "selected": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "6a58b149-7ded-44c8-ad82-9cdd60d4b22b"
+            }
+          ],
+          "value": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "6a58b149-7ded-44c8-ad82-9cdd60d4b22b"
+            }
+          ]
+        },
+        {
+          "id": "show_top",
+          "type": "boolean",
+          "format": "switch",
+          "label": "زر العودة للأعلى",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "يبقى ثابتاً أثناء التمرير، في الجهة المقابلة لواتساب.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "top_label",
+          "type": "string",
+          "format": "text",
+          "label": "نص زر العودة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 24,
+          "value": {
+            "ar": "العودة للأعلى",
+            "en": "Back to top"
+          }
+        },
+        {
+          "id": "top_bg",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية زر العودة",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": "#140f0c"
+        },
+        {
+          "id": "top_ink",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون زر العودة",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": "#d4a24c"
+        },
+        {
+          "id": "top_side",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "جهة زر العودة",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "الافتراضي نهاية السطر، مقابل زر واتساب.",
+          "options": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "8c19a465-06ad-4538-869f-489524b3b3b4"
+            },
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "834b2584-a336-4a49-a887-1867029e1d28"
+            }
+          ],
+          "selected": [
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "834b2584-a336-4a49-a887-1867029e1d28"
+            }
+          ],
+          "value": [
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "834b2584-a336-4a49-a887-1867029e1d28"
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "da38adb0-4abf-4b47-a1e2-172806bf1a49",
+      "image": ""
+    }
+  ]
+}
