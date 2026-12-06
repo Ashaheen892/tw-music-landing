@@ -279,7 +279,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-music-landing",
-  name: { ar: "مجموعة الآلات الموسيقية", en: "Musical instruments" },
+  name: { ar: "مجموعة الآلات الموسيقية", en: "Saji Musical instruments" },
   description: {
     ar: "صفحتا هبوط لمتاجر الآلات الموسيقية. مقام تعرض اختيار الآلة المناسبة والدوزان بالصوت وحاسبة الإيجار والدروس وجدار الآلات، ووتر تختصر الطريق إلى الآلات والدروس والآراء.",
     en: "Two landing pages for music stores. Maqam matches an instrument, plays tuning notes, compares renting and buying, lists lessons and the gear wall. Watar goes straight to the gear, lessons and reviews.",
