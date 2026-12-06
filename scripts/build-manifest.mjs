@@ -165,6 +165,19 @@ const components = [
     ],
   },
   {
+    title: "شاشة العزف (ريلز)",
+    icon: "sicon-image",
+    name: "music-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["عزف حي", "Live playing"], title: ["اسمع الآلة قبل أن تطلبها", "Hear it before you order"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/3709162/3709162-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/3709162/pexels-photo-3709162.jpeg?auto=compress&cs=tinysrgb&w=600", ["الغيتار", "Guitar"], ["نقر وأوتار", "Picking"], ["آلتك", "Your match"], "#match"],
+        ["https://videos.pexels.com/video-files/4553974/4553974-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/4553974/pexels-photo-4553974.jpeg?auto=compress&cs=tinysrgb&w=600", ["الأكوستيك", "Acoustic"], ["لحن هادئ", "A soft tune"], ["المتجر", "Shop"], "#shop"],
+        ["https://videos.pexels.com/video-files/4553977/4553977-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/4553977/pexels-photo-4553977.jpeg?auto=compress&cs=tinysrgb&w=600", ["التمرين", "Practice"], ["أول درس", "First lesson"], ["الدروس", "Lessons"], "#lessons"],
+        ["https://videos.pexels.com/video-files/4708934/4708934-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4708934/pexels-photo-4708934.jpeg?auto=compress&cs=tinysrgb&w=600", ["الحفلة", "The gig"], ["على المسرح", "On stage"], ["", ""], ""],
+      ] }),
+  },
+  {
     title: "أسئلة الموسيقى",
     icon: "sicon-help",
     name: "music-faq",
@@ -232,6 +245,13 @@ const components = [
     }),
   },
   {
+    title: "تذكرة الحفلة (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "music-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["تذكرة دخول · الصف الأول", "Admit one · front row"], title: ["خصم على أول آلة", "Off your first instrument"], text: ["قدّم التذكرة عند الدفع، والحصة الأولى علينا.", "Show the ticket at checkout; the first lesson is on us."], percent: ["١٢٪", "12%"], code: "MAQAM12", note: ["على الآلات فوق ٥٠٠ ر.س.", "On instruments over SAR 500."], button: ["اختر آلتك", "Pick your instrument"], image: IMG.phones }),
+  },
+  {
     title: "فوتر الأسطوانة",
     icon: "sicon-store",
     name: "vinyl-footer",
@@ -248,26 +268,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن آلة", "Hello, I have a question about an instrument"],
       waBg: "#8c1c13", waInk: "#ffffff", topBg: "#140f0c", topInk: "#d4a24c",
     }),
-  },
-  {
-    title: "شاشة العزف (ريلز)",
-    icon: "sicon-image",
-    name: "music-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["عزف حي", "Live playing"], title: ["اسمع الآلة قبل أن تطلبها", "Hear it before you order"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/3709162/3709162-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/3709162/pexels-photo-3709162.jpeg?auto=compress&cs=tinysrgb&w=600", ["الغيتار", "Guitar"], ["نقر وأوتار", "Picking"], ["آلتك", "Your match"], "#match"],
-        ["https://videos.pexels.com/video-files/4553974/4553974-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/4553974/pexels-photo-4553974.jpeg?auto=compress&cs=tinysrgb&w=600", ["الأكوستيك", "Acoustic"], ["لحن هادئ", "A soft tune"], ["المتجر", "Shop"], "#shop"],
-        ["https://videos.pexels.com/video-files/4553977/4553977-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/4553977/pexels-photo-4553977.jpeg?auto=compress&cs=tinysrgb&w=600", ["التمرين", "Practice"], ["أول درس", "First lesson"], ["الدروس", "Lessons"], "#lessons"],
-        ["https://videos.pexels.com/video-files/4708934/4708934-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4708934/pexels-photo-4708934.jpeg?auto=compress&cs=tinysrgb&w=600", ["الحفلة", "The gig"], ["على المسرح", "On stage"], ["", ""], ""],
-      ] }),
-  },
-  {
-    title: "تذكرة الحفلة (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "music-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["تذكرة دخول · الصف الأول", "Admit one · front row"], title: ["خصم على أول آلة", "Off your first instrument"], text: ["قدّم التذكرة عند الدفع، والحصة الأولى علينا.", "Show the ticket at checkout; the first lesson is on us."], percent: ["١٢٪", "12%"], code: "MAQAM12", note: ["على الآلات فوق ٥٠٠ ر.س.", "On instruments over SAR 500."], button: ["اختر آلتك", "Pick your instrument"], image: IMG.phones }),
   },
 ];
 
