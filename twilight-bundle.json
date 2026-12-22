@@ -3386,20 +3386,20 @@
         {
             "id": "e90bd701-12dc-4ac2-ba27-7e316dd2faec",
             "path": "templates.maqam",
-            "category_id": "",
+            "category_id": 2005551290,
             "primary_color": "#8c1c13",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/g4tq1gj3647n/maqam"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/g4tq1gj3647n/maqam",
+            "is_default": true
         },
         {
             "id": "411523a1-e4d2-4ab1-bcbe-3c559941b7c2",
             "path": "templates.watar",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#a0742c",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/g4tq1gj3647n/watar"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/g4tq1gj3647n/watar",
+            "is_default": false
         }
     ]
 }
