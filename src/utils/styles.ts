@@ -84,9 +84,6 @@ export const baseCss = `
 html[data-lp-editing="0"] .mu-empty, html[data-lp-editing="0"] .mu-hint { display: none !important; }
 .mu-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.mu-host) { background: #f5f0e6; }
-html.mu-mode-light { ${LIGHT} }
-html.mu-mode-dark { ${DARK} }
-html.mu-mode-dark body:has(.mu-host) { background: #120d0a; }
 .component-card:has(> .mu-host:not(:empty)) { min-height: 0; }
 .mu-root {
   ${LIGHT}
@@ -95,13 +92,8 @@ html.mu-mode-dark body:has(.mu-host) { background: #120d0a; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--mu-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.mu-kit-font .mu-root { --display:'Qahiri', sans-serif; --sans:'Cairo', system-ui, sans-serif; font-family: var(--sans); }
 .mu-root.mu-light { ${LIGHT} }
-.mu-root.mu-dark, html.mu-mode-dark .mu-root.mu-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.mu-mode-light) body:has(.mu-host) { background: #120d0a; }
-  html:not(.mu-mode-light) .mu-root.mu-auto { ${DARK} }
-}
+.mu-root.mu-dark { ${DARK} }
 .mu-root *, .mu-root *::before, .mu-root *::after { box-sizing: border-box; }
 .mu-root img { max-width: 100%; display: block; }
 .mu-root :where(a) { color: inherit; text-decoration: none; }

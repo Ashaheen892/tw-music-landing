@@ -64,8 +64,8 @@ export const collection = (id, itemLabel, fields, value, min, max) => ({
   }),
 });
 
-export const scheme = () => drop("color_scheme", "وضع الألوان", [["auto", "حسب رأس الصفحة"], ["light", "فاتح دائماً"], ["dark", "داكن دائماً"]], "auto",
-  "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.");
+export const scheme = () => drop("color_scheme", "وضع الألوان", [["auto", "تلقائي (فاتح)"], ["light", "فاتح دائماً"], ["dark", "داكن دائماً"]], "auto",
+  "التلقائي يعرض القسم فاتحاً. اختر داكن دائماً لقسم بلون داكن.");
 
 export const buyHint = "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.";
 
@@ -84,111 +84,6 @@ const social = (value) => choice("network", value, SOCIAL.find((item) => item[0]
 
 const MEDIA = [["none", "بدون"], ["icon", "أيقونة"], ["image", "صورة مصغرة"]];
 const MOTION = [["right", "متحرك لليمين →"], ["left", "متحرك لليسار ←"], ["still", "ثابت"]];
-
-/** Header: strips, logo, brand, links, font, sticky, mode toggle. */
-export function headerFields(o) {
-  return [
-    collection("bars", "شريط", [
-      text("text", "نص الشريط", L("", ""), { max: 140 }),
-      drop("media", "بجانب النص", MEDIA, "icon", "اختر أيقونة من مكتبة سلة أو صورة صغيرة لمنتج أو شعار."),
-      icon("icon", "الأيقونة", "sicon-megaphone"),
-      image("image", "الصورة المصغرة", o.thumbDesc),
-      drop("motion", "حركة الشريط", MOTION, "right", "المتحرك يمرّ الجملة باستمرار في الاتجاه المختار ويتوقف عند مرور المؤشر. الثابت يُبقيها في الوسط."),
-      url("link", "رابط الشريط", "", "اختياري. يفتح عند الضغط على الشريط."),
-      color("bg", "خلفية هذا الشريط", "", "اتركه فارغاً ليأخذ لون الشريط العام."),
-      color("ink", "كتابة هذا الشريط", "", "اتركه فارغاً ليأخذ لون الكتابة العام."),
-    ], o.bars.map(([ar, en, media, iconName, img, motion]) => ({
-      text: L(ar, en),
-      media: choice("media", media, MEDIA.find((m) => m[0] === media)[1]),
-      icon: iconName || "sicon-megaphone",
-      image: img || "",
-      motion: choice("motion", motion, MOTION.find((m) => m[0] === motion)[1]),
-      link: "", bg: "", ink: "",
-    })), 0, 5),
-    drop("bars_layout", "عرض الأشرطة", [["stack", "كل شريط في سطر"], ["rotate", "شريط واحد يتبدل"]], o.barsLayout || "rotate",
-      "كل شريط في سطر يعرض الأشرطة فوق بعضها. شريط واحد يتبدل يعرض شريطاً كل ٤ ثوانٍ ويتوقف عند مرور المؤشر."),
-    color("announce_bg", "خلفية الشريط في الفاتح", "", "اتركه فارغاً ليأخذ لون المتجر الأساسي."),
-    color("announce_ink", "كتابة الشريط في الفاتح", "", "اتركه فارغاً ليأخذ لون الكتابة المقابل للون الأساسي."),
-    color("announce_bg_dark", "خلفية الشريط في الداكن", "", "اتركه فارغاً ليبقى لون المتجر الأساسي في الداكن."),
-    color("announce_ink_dark", "كتابة الشريط في الداكن", "", "اتركه فارغاً ليبقى لون الكتابة المقابل في الداكن."),
-    line("hd-announce"),
-    image("logo", "شعار", "اتركه فارغاً ليظهر اسم المتجر. المقاس المقترح 280×80 بكسل."),
-    image("logo_dark", "شعار للوضع الداكن", "يظهر عندما تكون الصفحة داكنة. بدونه يُستخدم الشعار الأساسي."),
-    text("brand", "اسم المتجر", L(...o.brand)),
-    text("mark", "سطر صغير تحت الاسم", L(...o.mark)),
-    url("home_url", "رابط الشعار", "#"),
-    line("hd-brand"),
-    collection("links", "رابط", [text("label", "النص", L(...o.links[0][0])), url("url", "الرابط", o.links[0][1])],
-      o.links.map(([label, link]) => ({ label: L(...label), url: link })), 0, 6),
-    line("hd-links"),
-    sw("use_kit_font", "خط المجموعة", false, o.fontDesc),
-    sw("sticky", "تثبيت الرأس عند التمرير", true, "يبقى الشعار ظاهراً أثناء نزول الزائر."),
-    sw("show_mode_toggle", "زر الفاتح والداكن", true, "أيقونة في الرأس تتبدل بين القمر والشمس، وتبدّل الأقسام المضبوطة على حسب الصفحة، وتتذكر اختيار الزائر."),
-    drop("default_mode", "وضع الصفحة عند الفتح", [["light", "فاتح"], ["dark", "داكن"], ["system", "حسب جهاز الزائر"]], "light"),
-    color("bg_color", "لون الخلفية"),
-  ];
-}
-
-/** Footer: bottom strip, brand, about, payments, two link columns, social, fixed WhatsApp and back-to-top. */
-export function footerFields(o) {
-  const pay = payIcons(o.payBg, o.payInk, o.payAccent);
-  const sides = [["start", "بداية السطر"], ["end", "نهاية السطر"]];
-  return [
-    text("announce", "الشريط الإعلاني", L(...o.announce), { desc: "يظهر فوق الفوتر. اتركه فارغاً لإخفاء الشريط." }),
-    drop("announce_mode", "حركة الشريط", [["move", "متحرك"], ["still", "ثابت"]], "move", "المتحرك يمرّ الجملة باستمرار. الثابت يُبقيها في الوسط."),
-    color("announce_bg", "خلفية الشريط في الفاتح", "", "اتركه فارغاً ليأخذ لون المتجر الأساسي."),
-    color("announce_ink", "كتابة الشريط في الفاتح", "", "اتركه فارغاً ليأخذ لون الكتابة المقابل للون الأساسي."),
-    color("announce_bg_dark", "خلفية الشريط في الداكن", "", "اتركه فارغاً ليبقى لون المتجر الأساسي في الداكن."),
-    color("announce_ink_dark", "كتابة الشريط في الداكن", "", "اتركه فارغاً ليبقى لون الكتابة المقابل في الداكن."),
-    line("ft-announce"),
-    image("logo", "شعار", "اتركه فارغاً ليظهر اسم المتجر. المقاس المقترح 280×80 بكسل."),
-    image("logo_dark", "شعار للوضع الداكن", "يظهر عندما تكون الصفحة داكنة. بدونه يُستخدم الشعار الأساسي."),
-    text("brand", "اسم المتجر", L(...o.brand)),
-    text("mark", "سطر صغير تحت الاسم", L(...o.mark)),
-    area("about", "نبذة", L(...o.about)),
-    collection("payments", "وسيلة دفع", [
-      image("image", "أيقونة 64×64", "المقاس: 64×64 بكسل، بصيغة PNG وخلفية شفافة."),
-      text("label", "الاسم", L("مدى", "mada"), { max: 20 }),
-    ], [
-      { image: pay.mada, label: L("مدى", "mada") },
-      { image: pay.card, label: L("بطاقة", "Card") },
-      { image: pay.wallet, label: L("محفظة", "Wallet") },
-      { image: pay.split, label: L("تقسيط", "Split pay") },
-    ], 0, 8),
-    line("ft-cols"),
-    text("col1_title", "عنوان العمود الأول", L(...o.col1Title)),
-    collection("col1", "رابط", [text("label", "النص", L(...o.col1[0][0])), url("url", "الرابط", o.col1[0][1])],
-      o.col1.map(([label, link]) => ({ label: L(...label), url: link })), 0, 6),
-    text("col2_title", "عنوان العمود الثاني", L("المساعدة", "Help")),
-    collection("col2", "رابط", [text("label", "النص", L("الأسئلة", "Questions")), url("url", "الرابط", "#faq")],
-      o.col2.map(([label, link]) => ({ label: L(...label), url: link })), 0, 6),
-    text("col3_title", "عنوان العمود الثالث", L("تابعنا", "Follow us")),
-    collection("social", "حساب", [
-      drop("network", "الأيقونة", SOCIAL, "instagram", "تظهر الأيقونة بجانب الرابط."),
-      url("url", "الرابط", "https://instagram.com/"),
-    ], [
-      { network: social("instagram"), url: "https://instagram.com/" },
-      { network: social("snapchat"), url: "https://snapchat.com/" },
-      { network: social("tiktok"), url: "https://tiktok.com/" },
-      { network: social("x"), url: "https://x.com/" },
-    ], 0, 6),
-    text("copyright", "سطر الحقوق", L(...o.copyright)),
-    text("legal", "السجل والرقم الضريبي", L("س.ت ١٠١٠٠٠٠٠٠٠ — الرقم الضريبي ٣٠٠٠٠٠٠٠٠٠٠٠٠٠٣", "CR 1010000000 — VAT 300000000000003")),
-    line("dock-line"),
-    sw("show_whatsapp", "زر واتساب ثابت", true, "يبقى ظاهراً أثناء تمرير الصفحة."),
-    text("whatsapp_number", "رقم واتساب", "201153958512", { multilang: false, desc: "بالصيغة الدولية بدون + أو مسافات." }),
-    text("whatsapp_message", "رسالة واتساب الجاهزة", L(...o.waMessage)),
-    color("whatsapp_bg", "خلفية زر واتساب", o.waBg),
-    color("whatsapp_ink", "لون أيقونة واتساب", o.waInk),
-    drop("whatsapp_side", "جهة زر واتساب", sides, "start", "إذا اخترت الجهة نفسها لزر الرجوع، يُرفع واتساب فوقه حتى لا يتداخلا."),
-    sw("show_top", "زر العودة للأعلى", true, "يبقى ثابتاً أثناء التمرير، في الجهة المقابلة لواتساب."),
-    text("top_label", "نص زر العودة", L("العودة للأعلى", "Back to top"), { max: 24 }),
-    color("top_bg", "خلفية زر العودة", o.topBg),
-    color("top_ink", "لون زر العودة", o.topInk),
-    drop("top_side", "جهة زر العودة", sides, "end", "الافتراضي نهاية السطر، مقابل زر واتساب."),
-    color("bg_color", "لون الخلفية"),
-  ];
-}
 
 export const videoHint = "رابط ملف MP4 أو يوتيوب أو فيميو. يعمل بلا صوت، والصورة تظهر قبل تحميله.";
 
@@ -283,7 +178,7 @@ export function contactFields(o) {
     text("whatsapp_label", "عنوان زر واتساب", L("واتساب", "WhatsApp")),
     text("whatsapp_text", "نص زر واتساب", L(...o.waText)),
     text("whatsapp_message", "رسالة واتساب الجاهزة", L(...o.waMessage)),
-    plain("email", "البريد", "hello@saji-tech.com", "يظهر زر بريد. اتركه فارغاً لإخفائه."),
+    plain("email", "البريد", "", "يظهر زر بريد. اتركه فارغاً لإخفائه."),
     text("email_label", "عنوان زر البريد", L("البريد", "Email")),
     text("hours", "ساعات الرد", L(...o.hours)),
     color("bg_color", "لون الخلفية"),
@@ -295,7 +190,6 @@ export function writeBundle(meta, components, templates) {
   const KNOWN = { "sicon-layers": "sicon-list", "sicon-chart": "sicon-star", "sicon-shopping-bag": "sicon-box", "sicon-chat-bubbles": "sicon-chat", "sicon-award": "sicon-star2", "sicon-users": "sicon-store", "sicon-phone": "sicon-chat" };
   for (const component of components) {
     component.icon = KNOWN[component.icon] || component.icon;
-    if (component.name.endsWith("-footer")) component.icon = "sicon-footer";
     component.key = component.key || kid(`component|${meta.slug}|${component.name}`);
     component.image = component.image || "";
     if (!component.fields.some((field) => field.id === "color_scheme")) component.fields.push(scheme());

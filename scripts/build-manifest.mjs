@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(30041266, 900),
@@ -13,23 +13,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس المعادل",
-    icon: "sicon-store",
-    name: "eq-bar",
-    props: { "min-height": "90px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 136×104 بكسل. تظهر بحجم ٣٤×٢٦ بكسل.",
-      bars: [
-        ["آلات مضبوطة وجاهزة للعزف", "Instruments set up and ready to play", "image", "", IMG.thumb, "right"],
-        ["حصة تعليم مجانية مع كل آلة", "A free lesson with every instrument", "icon", "sicon-music", "", "still"],
-        ["تقسيط حتى ١٢ شهراً", "Pay over up to 12 months", "icon", "sicon-wallet", "", "right"],
-      ],
-      brand: ["مقام", "Maqam"], mark: ["آلات موسيقية", "musical instruments"],
-      links: [[["آلتك", "Your match"], "#match"], [["الدوزان", "Tuner"], "#tuner"], [["الدروس", "Lessons"], "#lessons"], [["المتجر", "Shop"], "#shop"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط قاهري للعناوين والقاهرة للنص.",
-    }),
-  },
   {
     title: "واجهة المسرح",
     icon: "sicon-image",
@@ -251,30 +234,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["تذكرة دخول · الصف الأول", "Admit one · front row"], title: ["خصم على أول آلة", "Off your first instrument"], text: ["قدّم التذكرة عند الدفع، والحصة الأولى علينا.", "Show the ticket at checkout; the first lesson is on us."], percent: ["١٢٪", "12%"], code: "MAQAM12", note: ["على الآلات فوق ٥٠٠ ر.س.", "On instruments over SAR 500."], button: ["اختر آلتك", "Pick your instrument"], image: IMG.phones }),
   },
-  {
-    title: "فوتر الأسطوانة",
-    icon: "sicon-store",
-    name: "vinyl-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["حصة تعليم مجانية مع كل آلة — تقسيط حتى ١٢ شهراً", "Free lesson with every instrument — pay over 12 months"],
-      brand: ["مقام", "Maqam"], mark: ["٣٣ ⅓ لفة", "33 ⅓ RPM"],
-      about: ["متجر سعودي للآلات الموسيقية والدروس، من العود إلى الدرامز.", "A Saudi store for instruments and lessons, from oud to drums."],
-      payBg: "#ffffff", payInk: "#140f0c", payAccent: "#8c1c13",
-      col1Title: ["الآلات", "Instruments"],
-      col1: [[["المتجر", "Shop"], "#shop"], [["آلتك المناسبة", "Your match"], "#match"], [["إيجار أم شراء", "Rent or buy"], "#rent"]],
-      col2: [[["الدروس", "Lessons"], "#lessons"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ مقام. جميع الحقوق محفوظة.", "© 2026 Maqam. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن آلة", "Hello, I have a question about an instrument"],
-      waBg: "#8c1c13", waInk: "#ffffff", topBg: "#140f0c", topInk: "#d4a24c",
-    }),
-  },
 ];
 
-const tail = ["music-charts", "music-labels", "music-setlist", "music-booth", "music-offer", "vinyl-footer"];
+const tail = ["music-charts", "music-labels", "music-setlist", "music-booth", "music-offer"];
 const templates = [
-  { name: "maqam", is_default: true, primary_color: "#8c1c13", order: ["eq-bar", "stage-hero", "sound-match", "tuning-fork", "rent-or-own", "lesson-plan", "gear-wall", "liner-notes", "music-reels", "music-faq", ...tail] },
-  { name: "watar", is_default: false, primary_color: "#a0742c", order: ["eq-bar", "stage-hero", "gear-wall", "lesson-plan", "liner-notes", "music-reels", "music-faq", ...tail] },
+  { name: "maqam", is_default: true, primary_color: "#8c1c13", order: ["stage-hero", "sound-match", "tuning-fork", "rent-or-own", "lesson-plan", "gear-wall", "liner-notes", "music-reels", "music-faq", ...tail] },
+  { name: "watar", is_default: false, primary_color: "#a0742c", order: ["stage-hero", "gear-wall", "lesson-plan", "liner-notes", "music-reels", "music-faq", ...tail] },
 ];
 
 writeBundle({
